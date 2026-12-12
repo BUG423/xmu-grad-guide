@@ -3,7 +3,7 @@
 [![GitHub Pages](https://github.com/BUG423/xmu-grad-guide/actions/workflows/pages.yml/badge.svg)](https://github.com/BUG423/xmu-grad-guide/actions/workflows/pages.yml)
 [![Online Platform](https://img.shields.io/badge/Web-在线毕业指引-blue.svg)](https://bug423.github.io/xmu-grad-guide/)
 [![React 19](https://img.shields.io/badge/React-19.2-61DAFB?logo=react&logoColor=black)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.x%2F6.x-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-6.0-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-8.x-646CFF?logo=vite&logoColor=white)](https://vite.dev/)
 [![Ant Design](https://img.shields.io/badge/Ant_Design-6.x-0170FE?logo=antdesign&logoColor=white)](https://ant.design/)
 [![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC_BY--NC--ND_4.0-red.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
@@ -35,7 +35,7 @@
 
 ### 环境准备
 
-- Node.js >= 18.0.0
+- Node.js 建议使用 22.13 及以上的 22.x 版本。根据 [锁定依赖](package-lock.json) 中 ESLint 与 Vite 的要求，也可用 20.19 及以上的 20.x 版本，或 24 及以上版本。
 - npm >= 9.0.0
 
 ### 开发与构建
@@ -58,6 +58,12 @@ npm run preview
 ```
 
 生产构建产物将输出至 `dist/` 目录，静态资源路径已预设适配 `/xmu-grad-guide/` 基础路径。
+
+---
+
+## 📚 项目文档
+
+[设计说明](docs/DESIGN.md) · [构建脚本](package.json) · [GitHub Pages 部署流程](.github/workflows/pages.yml)
 
 ---
 
